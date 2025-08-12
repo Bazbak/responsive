@@ -11,6 +11,7 @@
   background-image: var(--hero-bg-image-url, url(../../../images/hero-bg.jpg));
   background-position: center;
   background-size: cover;
+  container-type: inline-size;
 }
 
 .hero::before {
@@ -48,4 +49,9 @@
 
 .hero__button:hover {
   opacity: 0.6;
+}
+@container (width <=600px) {
+  .hero__title{
+    font-size: 45px;
+  }
 }

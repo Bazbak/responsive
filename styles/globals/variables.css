@@ -15,3 +15,9 @@
   --icons-list-link-hover-background-color: #80d994;
   --internal-padding: 40px 20px;
 }
+@media (width >= 600px) {
+  :root{
+    --section-padding: 40px 20px;
+    --internal-padding: 40px;
+  }
+}

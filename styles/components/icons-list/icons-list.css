@@ -32,3 +32,8 @@
   text-align: center;
   text-transform: uppercase;
 }
+@container (width >=500px) {
+  .icons-list{
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
